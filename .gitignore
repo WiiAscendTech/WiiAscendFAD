@@ -3,3 +3,10 @@ node_modules
 examples/npm/build
 
 .vscode
+node_modules/
+dist/
+build/
+.vscode/
+.idea/
+.env
+.env.*
